@@ -1,4 +1,4 @@
-[Linux]php+apache 和 php+nginx的区别
+### [Linux]php+apache 和 php+nginx的区别
 apache是通过mod_php来解析php  nginx是通过php-fpm(fast-cgi)来解析php
 1. PHP 解释器是否嵌入 Web 服务器进程内部执行
 mod_php 通过嵌入 PHP 解释器到 Apache 进程中，只能与 Apache 配合使用，而 cgi 和 fast-cgi 以独立的进程的形式出现，只要对应的Web服务器实现 cgi 或者 fast-cgi 协议，就能够处理 PHP 请求。
