@@ -88,3 +88,13 @@ stfz@stfz-desktop:~/myworkspace/github/st-study/obj$ kill -1 6998
 [12/Jun/2019:12:01:11] INFO: process 3 (pid 7002): configuration loaded
 
 ```
+```
+stfz@stfz-desktop:~/myworkspace/github/st-study/obj$ kill -15 6998
+
+[12/Jun/2019:14:43:44] INFO: watchdog: caught SIGTERM, terminating
+[12/Jun/2019:14:43:44] INFO: process 3 (pid 7002): caught SIGTERM, terminating
+[12/Jun/2019:14:43:44] INFO: process 1 (pid 7000): caught SIGTERM, terminating
+[12/Jun/2019:14:43:44] INFO: process 0 (pid 6999): caught SIGTERM, terminating
+[12/Jun/2019:14:43:44] INFO: process 2 (pid 7001): caught SIGTERM, terminating
+
+```
