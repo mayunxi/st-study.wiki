@@ -14,5 +14,3 @@ stfz@stfz-desktop:~/myworkspace/github/st-study/obj$ ps -axjf
 16425 16428 16424 16424 ?           -1 S     1000   0:00              \_ ./serve
 16425 16429 16424 16424 ?           -1 S     1000   0:00              \_ ./serve
 ```
-### 6.在Ubuntu 14.04 64bit上编译并研究State Threads网络线程库源码
-https://blog.csdn.net/tao_627/article/details/45788013
